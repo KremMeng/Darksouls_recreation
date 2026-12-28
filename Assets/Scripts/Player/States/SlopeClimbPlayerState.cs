@@ -11,7 +11,6 @@ public class SlopeClimbPlayerState : PlayerState {
     }
 
     protected override void OnStep(Player player){
-        // // 如果在陡峭的坡上idle，下滑
         var dir = player.SlopeAngle().slideDirection.normalized;
         player.horizontalVelocity += player.stat.current.slopeSlideMulti *dir;
         if (!player.IsOnSlope()) {

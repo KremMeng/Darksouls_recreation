@@ -867,14 +867,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 705507993}
-  m_LocalRotation: {x: 0.23279847, y: -0.13191587, z: 0.03188944, w: 0.96300894}
+  m_LocalRotation: {x: 0.22940269, y: -0.21037965, z: 0.050857324, w: 0.94896173}
   m_LocalPosition: {x: 0, y: 2.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 27.18, y: -15.6, z: 0}
+  m_LocalEulerAnglesHint: {x: 27.18, y: -25, z: 0}
 --- !u!114 &705507996
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1239,6 +1239,11 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 1, z: 0}
+--- !u!4 &1247559084 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3767531793769334510, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+  m_PrefabInstance: {fileID: 2743159448926559720}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1274831723
 GameObject:
   m_ObjectHideFlags: 0
@@ -2617,6 +2622,26 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2743159448703190297, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: solver.chain.Array.data[3].pull
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159448703190297, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: solver.effectors.Array.data[0].target
+      value: 
+      objectReference: {fileID: 1247559084}
+    - target: {fileID: 2743159448703190297, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: solver.effectors.Array.data[0].positionWeight
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159448703190298, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: solver.footSpeed
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159448703190298, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: solver.maxFootRotationAngle
+      value: 18
+      objectReference: {fileID: 0}
     - target: {fileID: 2743159448942869507, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
       propertyPath: anim
       value: 
@@ -2672,6 +2697,18 @@ PrefabInstance:
     - target: {fileID: 2743159448942869559, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -0.449
+      objectReference: {fileID: 0}
+    - target: {fileID: 3767531793769334510, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3767531793769334510, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.99
+      objectReference: {fileID: 0}
+    - target: {fileID: 3767531793769334510, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.08
       objectReference: {fileID: 0}
     - target: {fileID: 6594991255842610060, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
       propertyPath: m_IsActive

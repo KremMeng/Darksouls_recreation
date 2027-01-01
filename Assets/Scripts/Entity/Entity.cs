@@ -20,9 +20,10 @@ public abstract class EntityBase : MonoBehaviour {
     public float slopeLimit => cc.slopeLimit;//能爬上多少度的斜坡
     
     public float groundDip { get; protected set; }  //当前地面倾角
+    public string groundTag { get; protected set; }
     public Vector3 groundNormal { get; protected set; }   //当前的地面法线
     public Vector3 localSlopeDir { get; protected set; }  //当前地面的局部斜坡朝向
-    public RaycastHit groundHit;    //留住当前地面检测点信息，以免后续有用
+    public RaycastHit groundHit { get; protected set; }    //留住当前地面检测点信息，以免后续有用
 
     public Vector3 feetPos => position - transform.up * (height * 0.5f - cc.stepOffset); //stepOffset是台阶距离，也在面板上设置了
 
@@ -350,11 +351,12 @@ public abstract class Entity<T> : EntityBase where T : Entity<T> {
             //限制垂直速度：如果在向下运动不干涉，如果向上运动就要
         }
     }
-    //每帧更新地面相关数据
+    //每帧更新地面相关数据:不同类型地面播放不同声效等不同行为
     protected virtual void UpdateGround(RaycastHit hit){
         if (isGrounded) {
             groundHit = hit;
             groundNormal = groundHit.normal;
+            groundTag = groundHit.collider.tag;
             groundDip = Vector3.Angle(Vector3.up, groundHit.normal);
             //局部坡度法线方向
             localSlopeDir = new Vector3(groundNormal.x, 0, groundNormal.z).normalized;

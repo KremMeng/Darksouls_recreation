@@ -3,7 +3,12 @@
 /// </summary>
 public class GameTags {
     public static string Player = "Player";
+    
     public static string Enemy = "Enemy";
+    /// <summary>
+    /// 普通地面，如最开始SimpleScene的地面
+    /// </summary>
+    public static string Ground = "Ground";
     /// <summary>
     /// 危险区
     /// </summary>

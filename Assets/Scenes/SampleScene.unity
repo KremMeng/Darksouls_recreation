@@ -646,6 +646,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SingleStairs
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b3660fc7684b8db46b2752010f4bee44, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b3660fc7684b8db46b2752010f4bee44, type: 3}
 --- !u!1 &653341618
@@ -1061,7 +1065,7 @@ GameObject:
   - component: {fileID: 984561257}
   m_Layer: 6
   m_Name: slope (2)
-  m_TagString: slope
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2698,6 +2702,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -0.449
       objectReference: {fileID: 0}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: step1
+      value: 
+      objectReference: {fileID: 8300000, guid: b4f7c86e3042bdf40a59473aede7b5c1, type: 3}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].tagName
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].landSteps.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].moveSteps.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].landSteps.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: ddd57a437690ece47a3e77f837540e56, type: 3}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].landSteps.Array.data[1]
+      value: 
+      objectReference: {fileID: 8300000, guid: ddd57a437690ece47a3e77f837540e56, type: 3}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].moveSteps.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: b4f7c86e3042bdf40a59473aede7b5c1, type: 3}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].moveSteps.Array.data[1]
+      value: 
+      objectReference: {fileID: 8300000, guid: cc3f597a754a226489990f5cf33e163d, type: 3}
+    - target: {fileID: 2743159449904106565, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
+      propertyPath: surfaces.Array.data[0].moveSteps.Array.data[2]
+      value: 
+      objectReference: {fileID: 8300000, guid: 3ee68f62e003cd7478651c6222de5727, type: 3}
     - target: {fileID: 3767531793769334510, guid: 8379316d66f468740a6605cb2496b7e0, type: 3}
       propertyPath: m_RootOrder
       value: 3
